@@ -12,12 +12,28 @@ exact fact sheet and the structured brief it was checked against. Descriptive on
 
 | Week of | Headline |
 |---|---|
+| [2026-11-30](#2026-11-30) | Euro edges up against the lira; student month still 860 euros |
 | [2026-11-23](#2026-11-23) | New October prices put a student month in Italy at 860 euros |
 | [2026-11-16](#2026-11-16) | Euro eases to 55.67 lira; Italian student month stays 854 euros |
 | [2026-11-09](#2026-11-09) | Euro reaches 56 lira; a month in Italy still 854 euros |
 | [2026-11-02](#2026-11-02) | Euro edges up to 55.8 lira; a month in Italy: 854 euros |
 | [2026-10-26](#2026-10-26) | Euro steady near 55.7 lira; a month in Italy costs 854 euros |
 | [2026-10-22](#2026-10-22) | A month in Italy: 854 euros, or 47,834 lira |
+
+---
+
+<a id="2026-11-30"></a>
+## 2026-11-30: Euro edges up against the lira; student month still 860 euros
+
+*Consumer prices up to October 2026, exchange rate up to 27 November 2026.*
+
+No new consumer prices arrived this week, so the budget still rests on October 2026 data. A month as a student in Italy costs 860 euros, up 3.5 % on October 2025. Rent takes 470 euros, food 284 and other spending 106; local transport is free in Piedmont for students under 26. At October's average of 55.42 lira per euro, the month costs 47,663 lira, 17.8 % more than a year earlier.
+
+The euro edged up against the lira. The ECB reference rate on 27 November 2026 was 55.65 lira per euro, 0.12 % above 55.58 a week before. Over 30 days the rate rose 0.29 %, and over 365 days 13.2 %. At the latest rate, 1,000 lira buys 17.97 euros.
+
+In real terms the picture is unchanged. Turkish consumer prices are up 29.7 % over a year, Italian ones 5.6 %. Deflated by Turkish inflation, the budget equals 33,859 lira at 2025 prices, down 9.2 % from 37,290 a year before. The real EUR/TRY index stands at 93.4 against a 2025 base of 100, so Italy is cheaper for lira earners than in 2025.
+
+<sub>33 numbers checked against the fact sheet: [`2026-11-30.facts.json`](reports/briefs/2026-11-30.facts.json) · structured brief: [`2026-11-30.brief.json`](reports/briefs/2026-11-30.brief.json)</sub>
 
 ---
 

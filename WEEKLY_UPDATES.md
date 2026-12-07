@@ -12,6 +12,7 @@ exact fact sheet and the structured brief it was checked against. Descriptive on
 
 | Week of | Headline |
 |---|---|
+| [2026-12-07](#2026-12-07) | Euro slips against the lira; a student month stays 860 euros |
 | [2026-11-30](#2026-11-30) | Euro edges up against the lira; student month still 860 euros |
 | [2026-11-23](#2026-11-23) | New October prices put a student month in Italy at 860 euros |
 | [2026-11-16](#2026-11-16) | Euro eases to 55.67 lira; Italian student month stays 854 euros |
@@ -19,6 +20,21 @@ exact fact sheet and the structured brief it was checked against. Descriptive on
 | [2026-11-02](#2026-11-02) | Euro edges up to 55.8 lira; a month in Italy: 854 euros |
 | [2026-10-26](#2026-10-26) | Euro steady near 55.7 lira; a month in Italy costs 854 euros |
 | [2026-10-22](#2026-10-22) | A month in Italy: 854 euros, or 47,834 lira |
+
+---
+
+<a id="2026-12-07"></a>
+## 2026-12-07: Euro slips against the lira; a student month stays 860 euros
+
+*Consumer prices up to October 2026, exchange rate up to 4 December 2026.*
+
+Consumer prices still end in October 2026, so the budget is unchanged. A month as a student in Italy costs 860 euros, 3.5 % more than in October 2025. Rent takes 470 euros, food 284 and other spending 106; local transport is free in Piedmont for students under 26. At October's average of 55.42 lira per euro, the month costs 47,663 lira, up 17.8 % over a year.
+
+The euro slipped against the lira this week. The ECB reference rate on 4 December 2026 was 55.08 lira per euro, 1.02 % below 55.65 a week earlier. Over 30 days the rate fell 2.27 %, while over 365 days it is up 11.23 %. At the latest rate, 1,000 lira buys 18.15 euros.
+
+In real terms the picture holds. Turkish consumer prices are up 29.7 % over a year, Italian ones 5.6 %. Adjusted for Turkish inflation, the budget is worth 33,859 lira at 2025 prices, 9.2 % less than the 37,290 of a year before. The real EUR/TRY index stands at 93.4 against a 2025 base of 100, so Italy is cheaper for lira earners than in 2025.
+
+<sub>33 numbers checked against the fact sheet: [`2026-12-07.facts.json`](reports/briefs/2026-12-07.facts.json) · structured brief: [`2026-12-07.brief.json`](reports/briefs/2026-12-07.brief.json)</sub>
 
 ---
 

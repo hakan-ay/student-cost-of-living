@@ -1,0 +1,126 @@
+{
+ "headline": "Euro slips against the lira; a student month stays 860 euros",
+ "paragraphs": [
+  "Consumer prices still end in October 2026, so the budget is unchanged. A month as a student in Italy costs 860 euros, 3.5 % more than in October 2025. Rent takes 470 euros, food 284 and other spending 106; local transport is free in Piedmont for students under 26. At October's average of 55.42 lira per euro, the month costs 47,663 lira, up 17.8 % over a year.",
+  "The euro slipped against the lira this week. The ECB reference rate on 4 December 2026 was 55.08 lira per euro, 1.02 % below 55.65 a week earlier. Over 30 days the rate fell 2.27 %, while over 365 days it is up 11.23 %. At the latest rate, 1,000 lira buys 18.15 euros.",
+  "In real terms the picture holds. Turkish consumer prices are up 29.7 % over a year, Italian ones 5.6 %. Adjusted for Turkish inflation, the budget is worth 33,859 lira at 2025 prices, 9.2 % less than the 37,290 of a year before. The real EUR/TRY index stands at 93.4 against a 2025 base of 100, so Italy is cheaper for lira earners than in 2025."
+ ],
+ "cited_numbers": [
+  {
+   "fact_id": "budget_eur",
+   "as_written": "860"
+  },
+  {
+   "fact_id": "budget_eur",
+   "as_written": "860"
+  },
+  {
+   "fact_id": "budget_eur_yoy_pct",
+   "as_written": "3.5"
+  },
+  {
+   "fact_id": "rent_eur",
+   "as_written": "470"
+  },
+  {
+   "fact_id": "food_eur",
+   "as_written": "284"
+  },
+  {
+   "fact_id": "other_eur",
+   "as_written": "106"
+  },
+  {
+   "fact_id": "free_transport_age_limit",
+   "as_written": "26"
+  },
+  {
+   "fact_id": "eur_try_month_avg",
+   "as_written": "55.42"
+  },
+  {
+   "fact_id": "budget_try",
+   "as_written": "47,663"
+  },
+  {
+   "fact_id": "budget_try_yoy_pct",
+   "as_written": "17.8"
+  },
+  {
+   "fact_id": "eur_try_latest",
+   "as_written": "55.08"
+  },
+  {
+   "fact_id": "eur_try_change_7d_pct",
+   "as_written": "1.02"
+  },
+  {
+   "fact_id": "eur_try_week_ago",
+   "as_written": "55.65"
+  },
+  {
+   "fact_id": "days_in_30d_window",
+   "as_written": "30"
+  },
+  {
+   "fact_id": "eur_try_change_30d_pct",
+   "as_written": "2.27"
+  },
+  {
+   "fact_id": "days_in_365d_window",
+   "as_written": "365"
+  },
+  {
+   "fact_id": "eur_try_change_365d_pct",
+   "as_written": "11.23"
+  },
+  {
+   "fact_id": "try_amount_1000",
+   "as_written": "1,000"
+  },
+  {
+   "fact_id": "eur_per_1000_try",
+   "as_written": "18.15"
+  },
+  {
+   "fact_id": "tr_inflation_yoy_pct",
+   "as_written": "29.7"
+  },
+  {
+   "fact_id": "it_inflation_yoy_pct",
+   "as_written": "5.6"
+  },
+  {
+   "fact_id": "budget_try_at_2025_prices",
+   "as_written": "33,859"
+  },
+  {
+   "fact_id": "price_base_year",
+   "as_written": "2025"
+  },
+  {
+   "fact_id": "budget_real_try_yoy_pct",
+   "as_written": "9.2"
+  },
+  {
+   "fact_id": "budget_try_at_2025_prices_prev_year",
+   "as_written": "37,290"
+  },
+  {
+   "fact_id": "real_eur_try_index",
+   "as_written": "93.4"
+  },
+  {
+   "fact_id": "price_base_year",
+   "as_written": "2025"
+  },
+  {
+   "fact_id": "index_base_value",
+   "as_written": "100"
+  },
+  {
+   "fact_id": "price_base_year",
+   "as_written": "2025"
+  }
+ ]
+}

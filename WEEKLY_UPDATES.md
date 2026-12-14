@@ -12,6 +12,7 @@ exact fact sheet and the structured brief it was checked against. Descriptive on
 
 | Week of | Headline |
 |---|---|
+| [2026-12-14](#2026-12-14) | Euro edges up against the lira; student month holds at 860 euros |
 | [2026-12-07](#2026-12-07) | Euro slips against the lira; a student month stays 860 euros |
 | [2026-11-30](#2026-11-30) | Euro edges up against the lira; student month still 860 euros |
 | [2026-11-23](#2026-11-23) | New October prices put a student month in Italy at 860 euros |
@@ -20,6 +21,21 @@ exact fact sheet and the structured brief it was checked against. Descriptive on
 | [2026-11-02](#2026-11-02) | Euro edges up to 55.8 lira; a month in Italy: 854 euros |
 | [2026-10-26](#2026-10-26) | Euro steady near 55.7 lira; a month in Italy costs 854 euros |
 | [2026-10-22](#2026-10-22) | A month in Italy: 854 euros, or 47,834 lira |
+
+---
+
+<a id="2026-12-14"></a>
+## 2026-12-14: Euro edges up against the lira; student month holds at 860 euros
+
+*Consumer prices up to October 2026, exchange rate up to 11 December 2026.*
+
+October 2026 is still the latest month with consumer prices, so the budget has not moved. A student month in Italy costs 860 euros, 3.5 % more than in October 2025: 470 euros for rent, 284 for food and 106 for other spending, with local transport free in Piedmont for students under 26. Converted at October's average of 55.42 lira per euro, that is 47,663 lira, 17.8 % more over a year.
+
+The euro gained a little ground this week. The ECB reference rate on 11 December 2026 was 55.41 lira per euro, up 0.59 % from 55.08 a week earlier. Over 30 days the rate is down 0.86 %, and over 365 days it is up 10.99 %. At the latest rate, 1,000 lira buys 18.05 euros.
+
+For families earning in lira, the real picture is unchanged. Turkish consumer prices rose 29.7 % over a year against 5.6 % in Italy. Adjusted for Turkish inflation, the month is worth 33,859 lira at 2025 prices, down 9.2 % from 37,290 a year earlier. The real EUR/TRY index is 93.4, below its 2025 level of 100, meaning Italy is cheaper for lira earners than in 2025.
+
+<sub>33 numbers checked against the fact sheet: [`2026-12-14.facts.json`](reports/briefs/2026-12-14.facts.json) · structured brief: [`2026-12-14.brief.json`](reports/briefs/2026-12-14.brief.json)</sub>
 
 ---
 
